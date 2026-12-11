@@ -1,5 +1,10 @@
-## Hi there 👋
+## hey! 👋
 
+
+
+currently working on some personal projects, more to come soon!
+
+incoming swe intern at ms 
 <!--
 **360sym/360sym** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
